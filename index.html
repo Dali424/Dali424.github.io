@@ -1,0 +1,123 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Hyunjin Cho</title>
+    <meta name="author" content="Hyunjin Cho">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+      <tr style="padding:0px">
+        <td style="padding:0px">
+
+          <!-- ── Header ── -->
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr style="padding:0px">
+              <td style="padding:2.5%;width:63%;vertical-align:middle">
+                <p class="name" style="text-align: center;">Hyunjin Cho</p>
+                <p>
+                  I'm a master's student at <a href="https://www.gist.ac.kr/">GIST AI</a>, advised by <a href="https://sites.google.com/view/kyoobinlee/">Professor Kyoobin Lee</a>.
+                  My research focuses on <strong>humanoid robot learning</strong> and <strong>whole-body control</strong>, with particular emphasis on <strong>vision-language-action (VLA) models</strong> that learn from both human and robot data.
+                </p>
+                <p>
+                  Recently, I've been working on <strong>motion tokenizers</strong> that give humans and humanoids a shared action vocabulary, and on <strong>whole-body humanoid VLAs</strong> trained with large-scale simulation data for loco-manipulation.
+                </p>
+                <p style="text-align:center">
+                  <a href="mailto:hyunjincho@gm.gist.ac.kr">Email</a> &nbsp;/&nbsp;
+                  <a href="https://scholar.google.com/citations?user=epulv_YAAAAJ">Google Scholar</a> &nbsp;/&nbsp;
+                  <a href="https://github.com/Dali424">Github</a> &nbsp;/&nbsp;
+                  <a href="https://www.linkedin.com/in/%ED%98%84%EC%A7%84-undefined-74a7b6410/">LinkedIn</a>
+                </p>
+              </td>
+              <td style="padding:2.5%;width:37%;max-width:37%">
+                <a href="images/profile.jpg"><img style="width:100%;max-width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:50%;box-shadow:0 0 0 1px var(--border);" alt="profile photo" src="images/profile.jpg"></a>
+              </td>
+            </tr>
+          </tbody></table>
+
+          <!-- ── Publications ── -->
+          <table class="section-wrap" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <h2>Publications</h2>
+              </td>
+            </tr>
+          </tbody></table>
+          <table class="section-wrap" style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+            <tr class="paper-row">
+              <td style="padding:16px;width:20%;vertical-align:middle;">
+                <video class="paper-img" muted autoplay loop playsinline style="max-width:160px;height:auto;">
+                  <source src="images/papers/groundingforce_preview.mp4" type="video/mp4">
+                </video>
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:middle;">
+                <a href="https://groundingforce.github.io/">
+                  <span class="papertitle">Grounding Force: Image-Aligned Contact and Force Prediction for Vision-Language-Action Models</span>
+                </a><br>
+                Kangmin Kim, <strong>Hyunjin Cho</strong>, Sangmin Park, Sangbeom Lee, Geonhyup Lee, Kyoobin Lee<br>
+                <span class="venue-badge venue-badge--accepted">ICLR 2027</span>
+                <a href="https://groundingforce.github.io/">project page</a> &nbsp;/&nbsp;
+                <a href="https://openreview.net/forum?id=CQaSbDjtYm">OpenReview</a>
+                <p>A VLA that predicts where its next action makes contact and how hard it pushes, learned in simulation and needing no force or tactile sensor at test time.</p>
+              </td>
+            </tr>
+
+            <tr class="paper-row">
+              <td style="padding:16px;width:20%;vertical-align:middle;">
+                <video class="paper-img" muted autoplay loop playsinline style="max-width:160px;height:auto;">
+                  <source src="images/papers/higact_preview.mp4" type="video/mp4">
+                </video>
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:middle;">
+                <a href="https://doi.org/10.1109/UR69537.2026.11626729">
+                  <span class="papertitle">Hierarchical Gating Action Chunking Transformer for Joint Waist-Arm Humanoid Manipulation</span>
+                </a><br>
+                <strong>Hyunjin Cho</strong>, Kangmin Kim, Geonhyup Lee, Kyoobin Lee<br>
+                <span class="venue-badge venue-badge--accepted">UR 2026</span>
+                <a href="https://doi.org/10.1109/UR69537.2026.11626729">paper</a>
+                <p>HIG-ACT, an extension of ACT that decodes waist posture first and gates its influence on arm–hand actions, for humanoid manipulation that depends on the waist.</p>
+              </td>
+            </tr>
+
+            <tr class="paper-row">
+              <td style="padding:16px;width:20%;vertical-align:middle;">
+                <img src="images/papers/egtqc_preview.jpg" class="paper-img" alt="EG-TQC thumbnail">
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:middle;">
+                <a href="https://doi.org/10.3390/app15052773">
+                  <span class="papertitle">Entropy-Guided Distributional Reinforcement Learning with Controlling Uncertainty in Robotic Tasks</span>
+                </a><br>
+                <strong>Hyunjin Cho</strong>, Hyunseok Kim<br>
+                <span class="venue-badge venue-badge--accepted">Applied Sciences 2025</span>
+                <a href="https://doi.org/10.3390/app15052773">paper</a>
+                <p>EG-TQC, which adjusts the discount factor of truncated quantile critics from the policy entropy, for more stable reinforcement learning in long-horizon robotic tasks.</p>
+              </td>
+            </tr>
+
+          </tbody></table>
+
+          <!-- ── Footer ── -->
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:0px">
+                <br>
+                <p style="text-align:right;font-size:small;">
+                  Template from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.
+                </p>
+              </td>
+            </tr>
+          </tbody></table>
+
+        </td>
+      </tr>
+    </tbody></table>
+  </body>
+</html>
